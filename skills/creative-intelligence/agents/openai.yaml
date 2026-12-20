@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Intelligence"
+  short_description: "Direct and review edits with local evidence"
+  default_prompt: "Use $creative-intelligence to assess the actual review export against the creative brief and suggest the highest-impact timecoded changes."
